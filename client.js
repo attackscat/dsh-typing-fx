@@ -14,7 +14,7 @@
  */
 
 window.__ModuleLoader__.load({
-  id: '@local/dsh-typing-fx',
+  id: 'dsh-typing-fx',
   factory: (require) => {
     const React = require('react');
     const { useEffect, useRef, useState } = React;

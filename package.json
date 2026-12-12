@@ -1,7 +1,7 @@
 {
-  "name": "@local/dsh-typing-fx",
+  "name": "dsh-typing-fx",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "type": "module",
   "description": "打字打击感增强：为 DSH 输入框加上逐键辉光、对话区轻压、像素粒子、连击角标与复古键音，并在设置里提供完整调节台。",
   "exports": {
@@ -37,5 +37,13 @@
     "canvas",
     "chiptune",
     "pixel"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/attackscat/dsh-typing-fx.git"
+  },
+  "homepage": "https://github.com/attackscat/dsh-typing-fx#readme",
+  "bugs": {
+    "url": "https://github.com/attackscat/dsh-typing-fx/issues"
+  }
 }
