@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Typing FX",
+    "description": "Pixel-game typing feedback for the composer: a per-key glow, a halo that spreads outward from the box, pixel particles, a rising combo count and low, solid SFX.",
+    "detail": "Every keystroke makes a soft halo spread outward from the composer while the glyphs flash without moving. Particles and a combo badge launch upward from the caret, and the badge grows with the combo. Undo and Backspace have their own tones, and Enter sends with a low accent that carries an echo tail. Tune everything in Settings → Typing FX, or switch the whole effect off."
+  }
+}

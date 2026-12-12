@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Typing FX">
+  <rect width="64" height="64" rx="14" fill="#0d1720"/>
+  <rect x="11" y="25" width="34" height="24" rx="5" fill="#122531" stroke="#7bdcff" stroke-width="2.4"/>
+  <rect x="17" y="32" width="4" height="4" fill="#7bdcff"/>
+  <rect x="24" y="32" width="4" height="4" fill="#7bdcff"/>
+  <rect x="31" y="32" width="4" height="4" fill="#7bdcff"/>
+  <rect x="20" y="39" width="4" height="4" fill="#7bdcff" opacity="0.7"/>
+  <rect x="28" y="39" width="4" height="4" fill="#7bdcff" opacity="0.7"/>
+  <path d="M52 11 l1.8 4.6 l4.6 1.8 l-4.6 1.8 l-1.8 4.6 l-1.8 -4.6 l-4.6 -1.8 l4.6 -1.8z" fill="#7bdcff" opacity="0.9"/>
+  <circle cx="47" cy="30" r="2.6" fill="#7bdcff"/>
+  <circle cx="55" cy="37" r="2" fill="#ffd166"/>
+  <circle cx="45" cy="44" r="2.2" fill="#7bdcff" opacity="0.8"/>
+</svg>
