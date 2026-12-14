@@ -285,6 +285,14 @@ window.__ModuleLoader__.load({
         this.noise({ dur: 0.012, freq: 1200, vol: 0.08 });
       },
 
+      preview() {
+        if (!settings.sound) return;
+        this.key();
+        window.setTimeout(() => this.key(), 140);
+        window.setTimeout(() => this.erase(), 280);
+        window.setTimeout(() => this.send(), 460);
+      },
+
       lineBreak() {
         if (settings.sound !== true) return;
         this.tone({ from: 150, to: 80, dur: 0.12, type: 'sine', vol: 0.42 });
